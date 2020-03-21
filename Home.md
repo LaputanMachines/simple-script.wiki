@@ -1,5 +1,3 @@
-# SimpleScript Wiki: Language Documentation  
-
 Hello, and welcome to the SimpleScript Wiki. SimpleScript is an interpreted programming language modeled after BASIC. It builds upon the standard lexical grammars of BASIC (with a few added improvements for 2020), and it is portable. The pages included in this Wiki will show you how to use and understand SimpleScript.
 
 ---
